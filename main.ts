@@ -12,11 +12,11 @@ const recipe: string[] = [
   "2 tomatoes (wedged), 3 spring onions (cut 3cm), 40g kemangi (lemon basil)",
   "",
   "1. Rub chicken with lime, 1 tsp salt; rest 15 min.",
-  "2. Pound paste coarse (or blend with oil).",
-  "3. Wide pot, medium: stir-fry paste, lemongrass and all 3 leaves in oil 7 min till oil turns orange.",
+  "2. Pound or blend paste (add a splash of water).",
+  "3. Wide pot, medium: stir-fry paste, lemongrass and 3 leaves in oil 7 min till oil turns orange.",
   "4. Drain chicken, add; turn 5 min till opaque.",
   "5. Add water, 1 tsp salt; boil, cover, simmer low 20 min.",
-  "6. Uncover; medium, 10 min, till sauce is glossy and meat shrinks up the bone.",
+  "6. Uncover; medium, 10 min, till sauce is glossy and meat shrinks up bone.",
   "7. Add tomato, spring onion; 2 min. Off heat, fold in kemangi; cover 1 min. Serve with rice.",
 ];
 
